@@ -2,7 +2,7 @@
 
 Overturned is a free, non-commercial mod based on the U3 SDK of Unturned. This page only has the finished game for download.
 
-**The first download, version 1.08.0000, comes soon.**
+**[Download the newest version](https://github.com/Taktakyy/overturned/releases/latest/download/Overturned.zip)**
 
 ## How to play
 
